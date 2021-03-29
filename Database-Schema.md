@@ -1,1 +1,1 @@
-https://github.com/husseineid-mocha/FulcrumPhysio/blob/main/images/dbSchema.png
+![Schema Diagram](https://github.com/husseineid-mocha/FulcrumPhysio/blob/main/images/dbSchema.png)
